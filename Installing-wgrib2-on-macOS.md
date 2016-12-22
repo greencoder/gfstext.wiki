@@ -21,6 +21,11 @@ $ cd grib2
 $ sudo make
 ```
 
+Move the generated executable to your `/usr/local/bin/`:
+```
+$ sudo cp wgrib2/wgrib2 /usr/local/bin
+```
+
 ## Install Errors ##
 
 I kept hitting an errors when trying to install `libaec`. Finally I found some changes on the project website:
