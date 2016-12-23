@@ -41,7 +41,7 @@ ftp://ftp.cpc.ncep.noaa.gov/wd51we/wgrib2/intro_grib2.pdf
 |HPBL|Planetary Boundary Layer Height|m|surface|
 |ICAHT|ICAO Standard Atmosphere Reference Height|m||
 |ICEC|Ice Cover|proportion|surface|
-|ICSEV| | | |
+|ICSEV|Icing severity|non-dim| |
 |LAND|Land Cover (0=sea, 1=land)|Proportion|surface|
 |LFTX|Surface Lifted Index|K|500-1000 mb|
 |LHTFL|Latent Heat Net Flux|W/m2|surface|
