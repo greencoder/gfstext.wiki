@@ -1,4 +1,6 @@
-From 
+Grib Inventory:
+http://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfprsf00.grib2.shtml
+
 |  Variable |Description|Units|Levels Available|
 |---|---|---|---|
 |4LFTX|Best (4 layer) Lifted Index| | |
