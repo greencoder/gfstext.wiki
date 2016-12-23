@@ -69,10 +69,10 @@ http://www.nco.ncep.noaa.gov/pmb/docs/on388/table2.html
 |V-GWD| | | |
 |VFLX|Momentum flux, v component|N/m2||
 |VGRD|V-Component of Wind|m/s|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 10 m above ground, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 80 m above ground, 600 mb, 175 mb, 675 mb, 775 mb, 850 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
-|VRATE| | | |
+|VRATE|Ventilation Rate|m2/s| |
 |VSTM|V-Component Storm Motion|m/s|0-6000 m above ground|
 |VVEL|Vertical Velocity (Pressure)|Pa/s|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 850 mb, 600 mb, 175 mb, 675 mb, 775 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
 |VWSH|Vertical speed shear|1/s||
 |WATR|Water runoff|kg/m2||
 |WEASD|Water Equivalent of Accumulated Snow Depth|kg/m2|surface|
-|WILT| | | |
+|WILT| Wilting Point|fraction|surface|
