@@ -12,7 +12,7 @@ http://www.nco.ncep.noaa.gov/pmb/docs/on388/table2.html
 |DPT|Dew Point Temperature|K|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 2 m above ground, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 850 mb, 600 mb, 175 mb, 675 mb, 775 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
 |TMIN|Minimum temperature|K||
 |VWSH|Vertical speed shear|1/s||
-|HINDEX| | | |
+|HINDEX|Haines Index| | |
 |CPOFP|Percent frozen precipitation|%|surface|
 |PWAT|Precipitable Water|kg/m2|entire atmosphere (considered as a single layer)|
 |CIN|Convective Inhibition|J/kg|180-0 mb above ground, 90-0 mb above ground, surface, 255-0 mb above ground|
