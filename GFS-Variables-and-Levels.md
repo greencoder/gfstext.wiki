@@ -59,7 +59,7 @@ ftp://ftp.cpc.ncep.noaa.gov/wd51we/wgrib2/intro_grib2.pdf
 |SNOD|Snow Depth|m|surface|
 |SOILW|Volumetric Soil Moisture Content|fraction|0-0 m below ground, 0.01-0.01 m below ground, 0.1-0.1 m below ground, 0.3-0.3 m below ground, 0.6-0.6 m below ground, 0.04-0.04 m below ground, 3-3 m below ground, 1.6-1.6 m below ground, 1-1 m below ground|
 |SPFH|Specific Humidity|kg/kg|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 2 m above ground, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 850 mb, 600 mb, 175 mb, 675 mb, 775 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
-|SUNSD|Sunshine Duration| | |
+|SUNSD|Sunshine Duration|s| |
 |TCDC|Total Cloud Cover|%|entire atmosphere|
 |TMAX|Maximum temperature|K||
 |TMIN|Minimum temperature|K||
