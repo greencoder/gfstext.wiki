@@ -1,5 +1,8 @@
-Grib Inventory:
+Taken from Grib Inventory:
 http://www.nco.ncep.noaa.gov/pmb/products/hrrr/hrrr.t00z.wrfprsf00.grib2.shtml
+
+Table of Params and Units (not parsed):
+http://www.nco.ncep.noaa.gov/pmb/docs/on388/table2.html
 
 |  Variable |Description|Units|Level|
 |---|---|---|---|
