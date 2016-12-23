@@ -66,13 +66,13 @@ ftp://ftp.cpc.ncep.noaa.gov/wd51we/wgrib2/intro_grib2.pdf
 |TMP|Temperature|K|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, surface, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 2 m above ground, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 850 mb, 600 mb, 175 mb, 675 mb, 775 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
 |TOZNE|Total ozone|Dobson||
 |TSOIL|Soil Temperature Validation to deprecate|K|0-0 m below ground, 0.01-0.01 m below ground, 0.1-0.1 m below ground, 0.6-0.6 m below ground, 0.3-0.3 m below ground, 0.04-0.04 m below ground, 3-3 m below ground, 1.6-1.6 m below ground, 1-1 m below ground|
-|U-GWD|Gravity wave drag zonal acceleration?|m/s2| |
+|U-GWD|Zonal flux of gravity wave stress|N/m2| |
 |UFLX|Momentum flux, u component|N/m2||
 |UGRD|U-Component of Wind|m/s|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 10 m above ground, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 80 m above ground, 600 mb, 175 mb, 675 mb, 775 mb, 850 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
 |ULWRF|Upward Long-Wave Rad. Flux|W/m2|top of atmosphere, surface|
 |USTM|U-Component Storm Motion|m/s|0-6000 m above ground|
 |USWRF|Upward Short-Wave Radiation Flux|W/m2|surface|
-|V-GWD|Gravity wave drag meridional acceleration?|m/s2| |
+|V-GWD|Meridional flux of gravity wave stress|N/m2| |
 |VFLX|Momentum flux, v component|N/m2||
 |VGRD|V-Component of Wind|m/s|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 10 m above ground, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 80 m above ground, 600 mb, 175 mb, 675 mb, 775 mb, 850 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
 |VRATE|Ventilation Rate|m2/s| |
