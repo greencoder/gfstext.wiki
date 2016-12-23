@@ -32,7 +32,7 @@ ftp://ftp.cpc.ncep.noaa.gov/wd51we/wgrib2/intro_grib2.pdf
 |DLWRF|Downward Long-Wave Rad. Flux|W/m2|surface|
 |DPT|Dew Point Temperature|K|125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 100 mb, 350 mb, 450 mb, 325 mb, 200 mb, 700 mb, 800 mb, 2 m above ground, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 525 mb, 425 mb, 850 mb, 600 mb, 175 mb, 675 mb, 775 mb, 300 mb, 475 mb, 75 mb, 150 mb, 550 mb|
 |DSWRF|Downward Short-Wave Radiation Flux|W/m2|surface|
-|FLDCP| | | |
+|FLDCP|Field Capacity ((soil moisture)|fraction| |
 |GFLUX|Ground Heat Flux|W/m2|surface|
 |GUST|Wind Speed (Gust)|m/s|surface|
 |HGT|Geopotential Height|gpm|cloud base, 125 mb, 950 mb, 975 mb, 375 mb, 875 mb, 575 mb, 925 mb, surface, 725 mb, 650 mb, 1013.2 mb, 50 mb, 250 mb, 400 mb, 500 mb, 0C isotherm, cloud ceiling, 100 mb, 350 mb, 450 mb, 325 mb, highest tropospheric freezing level, 525 mb, 200 mb, 700 mb, 800 mb, 825 mb, 1000 mb, 225 mb, 750 mb, 625 mb, 275 mb, 900 mb, 263 K level, 425 mb, equilibrium level, 253 K level, 850 mb, 600 mb, level of adiabatic condensation from sfc, 175 mb, 675 mb, 775 mb, 300 mb, 475 mb, 75 mb, cloud top, 150 mb, 550 mb|
