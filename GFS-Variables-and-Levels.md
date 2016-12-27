@@ -43,7 +43,7 @@ ftp://ftp.cpc.ncep.noaa.gov/wd51we/wgrib2/intro_grib2.pdf
 |ICEC|Ice Cover|proportion|surface|
 |ICSEV|Icing severity|non-dim| |
 |LAND|Land Cover (0=sea, 1=land)|Proportion|surface|
-|LFTX|Surface Lifted Index|K|500-1000 mb|
+|LFTX|Surface Lifted Index|K|surface|
 |LHTFL|Latent Heat Net Flux|W/m2|surface|
 |MSLET|Mean Sea Level Pressure (NAM Model Reduction)|Pa||
 |O3MR|Ozone mixing ratio|kg/kg||
