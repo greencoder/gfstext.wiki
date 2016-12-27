@@ -81,4 +81,5 @@ ftp://ftp.cpc.ncep.noaa.gov/wd51we/wgrib2/intro_grib2.pdf
 |VWSH|Vertical speed shear|1/s||
 |WATR|Water runoff|kg/m2||
 |WEASD|Water Equivalent of Accumulated Snow Depth|kg/m2|surface|
-|WILT| Wilting Point|fraction|surface|
+|WILT|Wilting Point|fraction|surface|
+|WIND|Wind Speed|m/s|10 m above ground|
